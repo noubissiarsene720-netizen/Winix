@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Winix : gagne de l’argent avec mon code 8BIMA78FGX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f8f5; --surface:#ffffff; --text:#13251b; --muted:#53665b; --line:#dbe8df;
+  --green:#00a84f; --deep:#06331d; --sun:#ffc533;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0b1710; --surface:#14261b; --text:#eaf5ee; --muted:#a4bbab; --line:#27402f;}
+}
+:root[data-theme="dark"]{--bg:#0b1710; --surface:#14261b; --text:#eaf5ee; --muted:#a4bbab; --line:#27402f;}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,.code{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(160deg,#06331d 0%,#0a6a3a 62%,#12a355 100%);color:#fff;padding:44px 0 56px;border-radius:0 0 28px 28px}
+.hero h1{font-size:clamp(32px,9vw,50px);line-height:1.05;margin:0 0 14px;font-weight:800;letter-spacing:-.02em}
+.hero p{margin:0 0 28px;font-size:18px;color:#d5f0e0;max-width:46ch}
+.codebox{background:rgba(255,255,255,.12);border:1.5px dashed rgba(255,255,255,.55);border-radius:20px;padding:20px;text-align:center}
+.codebox small{display:block;color:#cfeedc;margin-bottom:6px}
+.code{font-size:clamp(30px,9vw,46px);font-weight:800;letter-spacing:.08em;margin:0 0 14px;user-select:all}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:0;font:600 16px system-ui,sans-serif;cursor:pointer;text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn-main{background:#fff;color:var(--deep)}
+.btn-alt{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.toast{min-height:20px;margin:10px 0 0;font-size:14px;color:var(--sun)}
+section{padding:40px 0 0}
+h2{font-size:26px;line-height:1.2;margin:0 0 16px;font-weight:800;letter-spacing:-.01em}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps li{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px}
+.steps b{flex:none;width:32px;height:32px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:15px}
+.steps span{display:block;color:var(--muted);font-size:15px}
+.cards{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.cards div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.cards strong{display:block}
+.cards span{color:var(--muted);font-size:14px}
+.cta{text-align:center}
+.cta .btn{background:var(--green);color:#fff}
+.legal{color:var(--muted);font-size:13px;padding:28px 0 36px}
+@media (prefers-reduced-motion:no-preference){.hero h1{animation:rise .6s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <h1>Gagne de l’argent depuis ton téléphone avec Winix</h1>
+  <p>Jeux, sondages, missions : Winix te récompense, et tu retires tes gains par Mobile Money ou en crypto. Utilise mon code pour recevoir un bonus de bienvenue.</p>
+  <div class="codebox">
+    <small>Mon code de parrainage</small>
+    <p class="code" id="code">8BIMA78FGX</p>
+    <div class="row">
+      <a class="btn btn-main" href="https://winix.co/u/8BIMA78FGX" target="_blank" rel="noopener">Rejoindre Winix</a>
+      <button class="btn btn-alt" id="copy" type="button">Copier le code</button>
+      <a class="btn btn-alt" id="wa" href="#" target="_blank" rel="noopener">Partager sur WhatsApp</a>
+    </div>
+    <p class="toast" id="toast" role="status" aria-live="polite"></p>
+  </div>
+</div></header>
+
+<main class="wrap">
+  <section>
+    <h2>Comment ça marche</h2>
+    <ol class="steps">
+      <li><b>1</b><div>Ouvre mon lien et installe Winix<span><a href="https://winix.co/u/8BIMA78FGX" target="_blank" rel="noopener" style="color:var(--green)">winix.co/u/8BIMA78FGX</a></span></div></li>
+      <li><b>2</b><div>Entre mon code 8BIMA78FGX<span>Saisis-le lors de la connexion pour recevoir ton bonus de bienvenue.</span></div></li>
+      <li><b>3</b><div>Gagne en jouant et en faisant des missions<span>Jeux, sondages, installation d’apps partenaires.</span></div></li>
+      <li><b>4</b><div>Retire tes gains<span>Mobile Money ou crypto, indiqués sans frais dans l’app.</span></div></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Ce que tu peux faire</h2>
+    <div class="cards">
+      <div><strong>Jeux et sondages</strong><span>Des gains affichés pour chaque activité, directement dans l’app</span></div>
+      <div><strong>Mobile Money</strong><span>MTN, Orange Money, Moov selon ton pays</span></div>
+      <div><strong>Crypto</strong><span>USDT, USDC, Litecoin</span></div>
+      <div><strong>Parrainage</strong><span>Invite des amis : tu touches 10 % de leurs gains pendant leur premier mois</span></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Prêt à commencer ?</h2>
+    <a class="btn" href="https://winix.co/u/8BIMA78FGX" target="_blank" rel="noopener">Rejoindre Winix avec mon code</a>
+  </section>
+
+  <p class="legal">Je suis parrain : si tu t’inscris avec mon code, je touche 10 % de tes gains pendant ton premier mois. Aucun revenu garanti : les gains dépendent de ton activité et des offres disponibles dans ton pays. Page non officielle, indépendante de Winix.</p>
+</main>
+
+<script>
+(function(){
+  var CODE="8BIMA78FGX", toast=document.getElementById("toast");
+  function say(m){toast.textContent=m;setTimeout(function(){toast.textContent="";},2500);}
+  function copy(){
+    function fallback(){
+      try{
+        var r=document.createRange();r.selectNodeContents(document.getElementById("code"));
+        var s=getSelection();s.removeAllRanges();s.addRange(r);
+        say(document.execCommand("copy")?"Code copié ✓":"Sélectionne le code pour le copier");
+      }catch(e){say("Sélectionne le code pour le copier");}
+    }
+    try{
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(CODE).then(function(){say("Code copié ✓");},fallback);
+      }else{fallback();}
+    }catch(e){fallback();}
+  }
+  document.getElementById("copy").addEventListener("click",copy);
+  var LINK="https://winix.co/u/"+CODE;var msg="Rejoins-moi sur Winix et gagne de l’argent depuis ton téléphone 💸\n\nUtilise mon code "+CODE+" lors de la connexion pour recevoir ton bonus de bienvenue.\n\n"+LINK;
+  document.getElementById("wa").href="https://wa.me/?text="+encodeURIComponent(msg);
+})();
+</script>
+</body>
+</html>
